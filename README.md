@@ -1,3 +1,5 @@
+
+
 # CCXT websockets DB updater
 
 A Python 3 command line program to subscribe cryptocurrency exchanges websockets and save order books in real time in a database.
@@ -48,7 +50,7 @@ cp samples/settings.ini data/
 virtualenv -p /usr/bin/python3.6 env
 
 # Activate the python virtual environment
-source ~/env/ccxtws/bin/activate
+source env/bin/activate
 
 # Install all required dependencies
 pip install -r requirements.txt
